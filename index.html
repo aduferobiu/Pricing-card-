@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Pricing</title>
+	<style>
+		:root {
+			--card-width: 320px;
+			--accent: #1e88e5;
+			--muted: #666;
+			--bg: #f6f8fa;
+		}
+
+		html,body {
+			height: 100%;
+			margin: 0;
+			font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+			background-color: var(--bg);
+			color: #111;
+		}
+
+		.pricing {
+			width: var(--card-width);
+			margin: 48px auto;
+			background-color: #fff;
+			box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+			padding: 20px;
+			text-align: left;
+			border-radius: 8px;
+		}
+
+		.title {
+			font-size: 22px;
+			font-weight: 700;
+			margin: 0 0 8px 0;
+		}
+
+		.price {
+			font-size: 18px;
+			color: green;
+			margin: 0 0 12px 0;
+		}
+
+		.features {
+			list-style: none;
+			padding-left: 0;
+			margin: 0 0 16px 0;
+		}
+
+		.features li {
+			padding: 8px 0;
+			border-bottom: 1px solid #f1f1f1;
+			color: var(--muted);
+			font-size: 14px;
+		}
+
+		.features li:last-child {
+			border-bottom: none;
+		}
+
+		.btn {
+			background: var(--accent);
+			color: white;
+			padding: 10px 20px;
+			border: none;
+			margin-top: 10px;
+			border-radius: 6px;
+			cursor: pointer;
+			font-weight: 600;
+		}
+
+		.btn:hover,
+		.btn:focus {
+			background: #1669b8;
+			outline: none;
+			box-shadow: 0 4px 12px rgba(22,105,184,0.18);
+		}
+
+		/* small responsive tweak */
+		@media (max-width: 360px) {
+			.pricing { width: calc(100% - 32px); margin: 20px auto; }
+		}
+	</style>
+</head>
+<body>
+
+	<div class="pricing" role="region" aria-label="Basic plan">
+		<h2 class="title">Basic Plan</h2>
+		<p class="price">$9.99 / month</p>
+
+		<ul class="features">
+			<li>1 GB Storage</li>
+			<li>Basic Support</li>
+			<li>All Core Features</li>
+		</ul>
+
+		<button class="btn" type="button">Start Trial</button>
+	</div>
+
+</body>
+</html>
